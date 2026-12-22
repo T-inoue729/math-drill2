@@ -1,4 +1,4 @@
-const SHELL='math-drill2-shell-v2', PAGES='math-drill2-pages';
+const SHELL='math-drill2-shell-v3', PAGES='math-drill2-pages';
 const FILES=['./','./drills.js','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-180.png','./icon-32.png'];
 const ROOT=new URL('./',self.location).href;
 self.addEventListener('install',e=>{e.waitUntil(caches.open(SHELL).then(c=>c.addAll(FILES)));self.skipWaiting();});
